@@ -1,0 +1,66 @@
+
+# ==============================
+# Java / Maven / Spring Boot
+# ==============================
+
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Maven wrapper generated binary
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# ==============================
+# React / Node / Vite
+# ==============================
+
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# Environment variables / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+application-local.properties
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.springBeans
+
+# ==============================
+# Operating System
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs and temporary files
+# ==============================
+
+*.tmp
+*.swp
+*.bak
